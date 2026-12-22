@@ -1,0 +1,16 @@
+/.env
+/.env.*
+!/.env.example
+/vendor/
+/.idea/
+/.vscode/
+/node_modules/
+/baocao/
+/ban-giao/
+*.log
+*.tmp
+*.zip
+*.pdf
+*.docx
+*.pyc
+__pycache__/
